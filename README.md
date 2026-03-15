@@ -12,4 +12,4 @@ This project analyzes pizza sales data using SQL to extract business insights.
 
 ## Tools Used
 SQL (MySQL)
-MS Excel
+
